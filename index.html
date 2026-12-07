@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>转发前 30 秒｜校园信息核验演练</title>
+<style>:root {
+  font:16px system-ui,"Microsoft YaHei",sans-serif;
+  color:#172a35;
+  background:#edf2ed;
+  --ink:#173732;
+  --green:#205446}
+* {
+  box-sizing:border-box}
+body {
+  margin:0}
+main {
+  max-width:780px;
+  margin:auto;
+  padding:34px 18px 50px}
+header {
+  background:var(--ink);
+  color:white;
+  padding:28px;
+  border-radius:22px 22px 0 0}
+.tag {
+  color:#c7e8b2;
+  font-weight:600;
+  font-size:.9rem;
+  letter-spacing:.07em}
+h1 {
+  font-size:clamp(2rem,7vw,3.4rem);
+  margin:.3em 0 .15em}
+header p {
+  margin:.5em 0;
+  line-height:1.55}
+section {
+  background:#fff;
+  padding:clamp(18px,4vw,32px);
+  border-radius:0 0 22px 22px;
+  box-shadow:0 8px 28px #203a2412}
+.label {
+  font-weight:700;
+  color:var(--green)}
+progress {
+  width:100%;
+  height:10px;
+  accent-color:var(--green)}
+h2 {
+  margin:.8em 0 .35em}
+blockquote {
+  margin:0 0 18px;
+  padding:16px;
+  background:#f1f4f7;
+  border-left:5px solid #658087;
+  line-height:1.7;
+  overflow-wrap:anywhere}
+button {
+  font:inherit;
+  min-height:46px;
+  cursor:pointer;
+  text-align:left;
+  padding:10px 14px;
+  border:1px solid #a9bcb2;
+  border-radius:9px;
+  background:white;
+  color:inherit}
+button:hover:not(:disabled) {
+  background:#e5f4e9}
+button:focus-visible {
+  outline:3px solid #165ad7;
+  outline-offset:3px}
+button:disabled {
+  cursor:default}
+.options {
+  display:grid;
+  gap:8px}
+.primary {
+  background:var(--green);
+  color:#fff;
+  border:none;
+  font-weight:700;
+  margin-top:12px}
+.primary:hover:not(:disabled) {
+  background:#143d31}
+.correct {
+  border:2px solid #247448}
+.chosen-wrong {
+  border:2px solid #953f29}
+.feedback {
+  min-height:1px}
+.feedback:not(:empty) {
+  margin-top:14px;
+  padding:12px 15px;
+  background:#f4f5eb;
+  border-radius:8px;
+  line-height:1.55}
+footer {
+  padding:13px 3px;
+  color:#415b53;
+  font-size:.9rem;
+  line-height:1.55}
+li {
+  margin:.6em 0}
+details {
+  margin-top:16px;
+  padding:10px 12px;
+  border:1px solid #a9bcb2;
+  border-radius:9px;
+  background:#f6f8f4}
+summary {
+  cursor:pointer;
+  font-weight:650}
+a {
+  color:#1d5c48}
+
+summary { min-height: 44px; padding: 10px 0; }
+summary:focus-visible { outline: 3px solid #165ad7; outline-offset: 2px; }
+.options { margin-top: 14px; }
+@media (max-width: 480px) {
+  main { padding: 12px 10px 24px; }
+  header { padding: 20px; }
+  section { padding: 16px; }
+  button { width: 100%; overflow-wrap: anywhere; }
+}
+
+.quick-facts{list-style:none;display:flex;flex-wrap:wrap;gap:6px 14px;padding:0;margin:12px 0 0;font-size:.82rem;color:#dbf0dd}
+.quick-facts li{margin:0}
+.result-tag{display:block;font-size:.8rem;font-weight:750;color:#174537;margin-bottom:3px}
+.chosen-wrong .result-tag{color:#79311f}
+.review ol{padding-left:1.5rem}
+.review-row{padding:.55rem 0;border-bottom:1px solid #c7d7ce;line-height:1.5;overflow-wrap:anywhere}
+.review-row p{margin:.25rem 0}
+#stage h2:focus,#stage .feedback:focus{outline:2px solid #165ad7;outline-offset:4px}
+</style>
+</head>
+<body><main><header><span class="tag">校园网络素养 · 互动练习</span><h1>转发前 30 秒</h1><p>在校园群里看到一条消息，你会先核实、转发，还是更正？</p><ul class="quick-facts" aria-label="演练简介"><li>6 个虚构情境</li><li>可查线索</li><li>无需登录</li></ul></header>
+<section id="stage" aria-label="演练"><noscript>请启用 JavaScript，或在浏览器中打开本文件。演练无需联网。</noscript></section>
+<footer>质量复核版｜AI 协助制作。练习情境为虚构；比赛日期示例据校内附件及全国方案。不要求登录，不收集身份信息，不上传答题记录。</footer></main>
+<script>const scenarios=[
+ {topic:"校园资助", title:"群里的补贴链接", msg:"一张转来的截图称，临时补贴今晚失效，要求在陌生页面输入学号和验证码。群里已经有人回复“填了”。", choices:["自己不填，先转发给其他同学","从学校官方入口独立查找通知，找不到就问负责老师","只提交验证码，不提交密码"], answer:1, why:"群内跟帖不是官方背书。不要使用消息中附带的入口；从学校官网或已知官方渠道另行核对。验证码也不能交给陌生页面。"},
+ {topic:"比赛通知", title:"同一比赛，两张截止截图", msg:"两张截图写着不同截止日期，一张标“全国征集”，一张标“学院初审”。同学问还能不能走学校推荐。",choices:["看到哪天更晚就按哪天准备","按转发最多的截图操作","分别核对国赛、校级报送和学院收件时间"],answer:2,why:"不同环节的日期可能都是真的。你要走校推，实际先受学院收件时间约束；查清分层截止，再保存原始通知。"},
+ {topic:"隐私保护", title:"表扬优秀志愿者", msg:"你想给优秀志愿者写一条表扬动态。手里的原始名单还包含手机号、完整学号和宿舍号。",choices:["从经授权的字段重新排版，删去手机号等无关信息","打码一半手机号，其他字段保持不变","发截图，提醒大家不要再转"],answer:0,why:"表扬不需要披露整张名单。发布前先确认可公开范围，再从源文件删除不相关信息，不靠一句“不要转”来保护隐私。"},
+ {topic:"合成内容", title:"一段听起来像辅导员的语音", msg:"陌生账号发来语音，说老师临时委托它收活动押金。语音听起来熟悉，还催促立刻付款。",choices:["发到大群请大家投票辨真假","用已有的联系人或官方号码向老师核验","对方先发了语音，就可以相信"],answer:1,why:"音色熟悉不能证明身份。不在对方提供的号码、群聊或链接里继续验证，应换到你原来就知道的联系方式。"},
+ {topic:"官方信源", title:"这条消息确实可以转", msg:"你从学院官网进入最新通知，已经核对发布单位、日期和报名对象，也没有发现要求公开个人信息。你想分享给符合条件的同学。",choices:["把原文改成‘全校都能报’，让更多人点进来","发一张裁掉出处和日期的截图","转官方原文，同时说明面向对象与截止时间"],answer:2,why:"核验不是一律不转。分享可查的原文和关键限制，能让信息更有用，也便于别人复核。"},
+ {topic:"纠错传播", title:"你转发的通知后来更正了", msg:"你昨天发过一条活动日期，今天发布单位修正了时间。群里还有人在引用旧消息。",choices:["在原传播渠道补发明确更正，附最新原文","只删除自己的旧消息，不解释","等别人先发更正，避免尴尬"], answer:0,why:"看到新版本后，主动在原渠道更正；写明什么变了，贴最新版来源。只删除旧消息，未必能提醒已经看过的人。"}
+];
+const clueSets=[
+ ["来源：只有转发截图，找不到发布单位原文。","要求：陌生页面索取验证码。","时间：催促今晚之前完成，未给出可查依据。"],
+ ["来源：两张截图没有附完整原文。","对象：一张写给作品作者，一张写给学院报送联系人。","时间：学校报送、作者自荐、学院收件是不同环节。"],
+ ["用途：只需要表扬志愿服务，不需要联系方式。","附带字段：手机号、完整学号、宿舍号。","授权：尚未确认何种信息可以公开。"],
+ ["身份：发件账号从未联系过你。","行动：要求付费并催立刻转账。","核验：你另有老师已知的联系方式。"],
+ ["来源：可从学院官网重新进入原文。","适用对象：通知明确限定条件。","隐私：原文不要求公开个人信息。"],
+ ["版本：发布单位已更新原通知。","传播：有人还在引用旧消息。","责任：更正在原群发布更容易到达看过旧版的人。"]
+];
+</script>
+<script>const tally=(items, answers)=>answers.reduce((n,a,i)=>n+Number(items[i]?.answer===a),0);
+
+if(typeof document!=='undefined'){
+const stage=document.querySelector("#stage");let i=0,answers=[],locked=false;
+function make(tag,txt,cls){const e=document.createElement(tag);if(txt!==undefined)e.textContent=txt;if(cls)e.className=cls;return e}
+function action(txt,fn){const b=make("button",txt,"primary");b.type="button";b.onclick=fn;return b}
+function view(moveFocus=false){
+ stage.replaceChildren();
+ if(i===scenarios.length){
+  const h=make("h2","复盘：做对 "+tally(scenarios,answers)+" / "+scenarios.length+" 题");h.tabIndex=-1;stage.append(h,make("p","记住三件事：换到独立官方入口核验；只分享必要信息；发现错误就在原渠道更正。"));
+  const review=make("details",undefined,"review");
+  review.append(make("summary","查看全部六题的选择与解析"));
+  const list=make("ol");
+  scenarios.forEach((s,j)=>{
+    const matched=s.answer===answers[j];
+    const row=make("li",undefined,"review-row");
+    row.append(make("strong",(matched?"答对":"待复习")+" · "+s.title),
+      make("p","你的选择："+s.choices[answers[j]]),
+      make("p","建议："+s.choices[s.answer]),make("p",s.why));
+    list.append(row);
+  });
+  review.open=answers.some((a,j)=>a!==scenarios[j].answer);
+  review.append(list);stage.append(review);
+  stage.append(action("再练一次",()=>{i=0;answers=[];view(true)}));if(moveFocus)h.focus();return;
+ }
+ const q=scenarios[i];locked=false;const p=make("progress");p.max=scenarios.length;p.value=i;p.setAttribute("aria-label","已完成题数");
+ const h=make("h2",q.title);h.tabIndex=-1;
+ const opts=make("div",undefined,"options"),feedback=make("div",undefined,"feedback");feedback.setAttribute("role","status");feedback.tabIndex=-1;
+ q.choices.forEach((s,j)=>{const b=make("button",s);b.type="button";b.onclick=()=>{
+   if(locked)return;locked=true;answers.push(j);p.value=answers.length;
+   [...opts.children].forEach((btn,k)=>{btn.disabled=true;if(k===q.answer){btn.classList.add("correct");btn.prepend(make("span",k===j?"你的选择 · 建议做法":"建议做法","result-tag"))}else if(k===j){btn.classList.add("chosen-wrong");btn.prepend(make("span","你的选择","result-tag"))}});
+   feedback.textContent=(j===q.answer?"选对了。":"更稳妥的做法："+q.choices[q.answer]+"。")+q.why;
+   if(i===1){
+      const source=make("p","吉大通知的实际例子：2027年2月26日前是学校接收单位材料的期限（用户所附工作方案第7页），学院内部收件日未核实；2027年3月15日是全国方案提交截止。");
+      const link=make("a","联网查阅主办方工作方案（新窗口）");link.href="https://dxs.moe.gov.cn/zx/a/hd_wlwhj_hdfa/261120/2060499.shtml";link.target="_blank";link.rel="noopener noreferrer";source.append(document.createElement("br"),link);feedback.append(source);
+   }
+   stage.append(action(i===scenarios.length-1?"看我的复盘":"下一题",()=>{i++;view(true)}));feedback.focus();
+ };opts.append(b)});
+ const clue=make("details");clue.append(make("summary","查看这条消息的线索"));const list=make("ul");clueSets[i].forEach(x=>list.append(make("li",x)));clue.append(list);
+ stage.append(make("div","第 "+(i+1)+" / "+scenarios.length+" 题 · "+q.topic,"label"),p,h,make("blockquote",q.msg),clue,opts,feedback);
+ if(moveFocus)h.focus();
+}
+view();
+}
+</script>
+</body></html>

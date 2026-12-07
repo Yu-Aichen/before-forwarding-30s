@@ -1,2 +1,7 @@
-# before-forwarding-30s
-An offline campus media-literacy exercise for verifying chat messages before forwarding.
+# 转发前 30 秒 · 校园信息核验演练
+
+在模拟群聊里练习识别未经核验的通知、可疑链接和其他常见传播风险。每题选完可查看判断依据。消息与情境为虚构。
+
+运行：下载 `index.html`，用现代浏览器打开。练习可离线完成；页面中的官方说明链接单独需要联网。不需要注册、安装软件或提供任何个人信息。
+
+此仓库只包含独立演练网页的源码，不含参赛表、传播佐证、署名资料或视频。许可证适用于本仓库文件，不涵盖所链接的第三方网站。
